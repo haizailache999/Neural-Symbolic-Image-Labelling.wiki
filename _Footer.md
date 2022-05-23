@@ -4,4 +4,4 @@ This is for FOIL:
       Help understanding (Av¬B) ≡ (B→A)     
 ![math1(1)](https://user-images.githubusercontent.com/90511158/169761833-e1f20668-c52b-4576-8997-9e656021d856.jpg)
     
-    2.aaa
+    2.(notice, example:Father(x,y) may be y is x's Father, or the opposite way)
