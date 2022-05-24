@@ -16,3 +16,5 @@ This is for FOIL:
        rule generation process cannot support nesting of functions and logical expressions, so its rule expression ability is still 
        inadequate.  However, it directly transforms the propositional rule learning process into first-order rule learning through 
        variable substitution, so it is more efficient than general inductive logic programming techniques.  
+
+## II. Some related work.
