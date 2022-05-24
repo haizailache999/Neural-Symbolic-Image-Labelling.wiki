@@ -18,3 +18,13 @@ This is for FOIL:
        variable substitution, so it is more efficient than general inductive logic programming techniques.  
 
 ## II. Some related work.
+    1. [Inductive Logic Programming](https://link.springer.com/content/pdf/10.1007/BF03037089.pdf)
+       Section 1.3:some disadvantages for previous versions of inductive systems.
+    2. [A very good paper for FOIL](https://link.springer.com/content/pdf/10.1007/BF00117105.pdf)
+       Section 4 is about FOIL. Let's look at the example in 4.2:
+       Want to get can-reach(X1,X2).
+       First choose linked-to(x1,x2),
+       Then choose linked-to(x1,x3): the - pairs of <2, >,<5, >,<8, > will be eliminated. (explanation: 2,5,8 are the end points and have no outputs, so  
+       they cannot link to any other point).
+       Then choose can-reach(x3,x2), then get the final result.
+       
