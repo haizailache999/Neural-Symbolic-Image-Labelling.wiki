@@ -4,4 +4,5 @@ This is for FOIL:
       Help understanding (Av¬B) ≡ (B→A)     
 ![math1(1)](https://user-images.githubusercontent.com/90511158/169761833-e1f20668-c52b-4576-8997-9e656021d856.jpg)
     
-    2.(notice, example:Father(x,y) may be y is x's Father, or the opposite way)
+    2. [A chinese version for FOIL](https://www.4k8k.xyz/article/weixin_45459356/116019830)
+       (notice, example:Father(x,y) may be y is x's Father, or the opposite way)
