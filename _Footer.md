@@ -10,3 +10,5 @@ This is for FOIL:
        (notice, example:Father(x,y) in this page means x is y's father, but for example in 1, it means the opposite way)
        An example to calculate FOIL_Gain: (Let's choose part3 Mother(z,y) to see how to get 0.32):
 ![1](https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-b2f1-edd4f9ec82e2.jpg)
+
+    3. ad
