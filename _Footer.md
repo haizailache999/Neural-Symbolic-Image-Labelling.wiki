@@ -12,7 +12,7 @@ This is for FOIL:
 ![1](https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-b2f1-edd4f9ec82e2.jpg)
 
     3. Advantage and disadvantage for FOIL. Related link: https://zhuanlan.zhihu.com/p/74816820
-       FOIL can be roughly regarded as a transition between propositional rule learning and inductive logic programming. Its top-down rule generation 
-       process cannot support nesting of functions and logical expressions, so its rule expression ability is still inadequate.  However, it directly 
-       transforms the propositional rule learning process into first-order rule learning through variable substitution, so it is more efficient than 
-       general inductive logic programming techniques.  
+       FOIL can be roughly regarded as a transition between propositional rule learning and inductive logic programming. Its top-down
+       rule generation process cannot support nesting of functions and logical expressions, so its rule expression ability is still 
+       inadequate.  However, it directly transforms the propositional rule learning process into first-order rule learning through 
+       variable substitution, so it is more efficient than general inductive logic programming techniques.  
