@@ -32,5 +32,16 @@ This is for FOIL:
        Some explanation for 4.3: 
        gain is negtive (or NA) if the new rules let positive literals less, and small if the new rules can only satify a few couple of positive literals. 
        So our purpose is to choose the max_gain, which means choose a best rule which can satify as much positive literals as possible. 
-       This kind of gain expression is the same as (Basic Knowledge part 3), note that 
+       This kind of gain expression is the same as (Basic Knowledge part 3), note that Ti(++)=Ti+1(+). Besides, introduce new free variable may get more 
+       credit than there is no new free variable, because it sometimes helpful.
+       Section 4.4:
+       Three rules in searching the space(helpful).
+       Existing variable: the one may be true: existing a Y that can satisfy R(x,y) but not satisfy S(y); the second one has the meaning: There is no 
+       such Y which can satisfy S(y) but there exists a Y that satisfy R(x,y). Note that: For the second one, if there is any y satifying S(y), then it 
+       cannot be true, so the limitation to y is much larger. Let's imagine that y=1,2,3 satify R(x,y) and y=3,4 satisfy S(y). This can be true for the 
+       first one because we can let y=1,2 but this must be false for the second one because it has y that satisfying S(y). So when there is negated 
+       literals on the right hand side, the order is important. (If no negated ones, there is only effect on the computational speed)
+
+=== III. Some code which may be useful. (haven't gone into details yet)
+    1. FOIL python: https://github.com/johntrimble/foil-python.
        
