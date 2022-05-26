@@ -27,4 +27,5 @@ This is for FOIL:
        Then choose linked-to(x1,x3): the - pairs of <2, >,<5, >,<8, > will be eliminated. (explanation: 2,5,8 are the end points and have no outputs, so  
        they cannot link to any other point).
        Then choose can-reach(x3,x2), then get the final result.
+       Some explanation for 4.3: gain is negtive (or NA) if the new rules let positive
        
