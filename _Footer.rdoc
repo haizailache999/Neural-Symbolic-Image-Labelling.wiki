@@ -41,7 +41,10 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
        cannot be true, so the limitation to y is much larger. Let's imagine that y=1,2,3 satify R(x,y) and y=3,4 satisfy S(y). This can be true for the 
        first one because we can let y=1,2 but this must be false for the second one because it has y that satisfying S(y). So when there is negated 
        literals on the right hand side, the order is important. (If no negated ones, there is only effect on the computational speed)
-
+       Recursive definition: Partial orderings are determined only once at the beginning. The method is in the article and prevent the recursive (or to 
+       say the unhelpful clauses).
+       Pruning: If you get Maximum Gain, you do not need to do more replacement. So we need to search for the literal with new variable which can reduce 
+       the number of literals.
 === III. Some code which may be useful. (haven't gone into details yet)
     1. FOIL python: https://github.com/johntrimble/foil-python.
        
