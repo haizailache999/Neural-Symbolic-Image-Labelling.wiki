@@ -29,7 +29,8 @@ This is for FOIL:
        Then choose linked-to(x1,x3): the - pairs of <2, >,<5, >,<8, > will be eliminated. (explanation: 2,5,8 are the end points and have no outputs, so  
        they cannot link to any other point).
        Then choose can-reach(x3,x2), then get the final result.
-       Some explanation for 4.3: gain is negtive (or NA) if the new rules let positive literals less, and small if the new rules can only satify a few 
-       couple of positive literals. So our purpose is to choose the max_gain, which means choose a best rule which can satify as much positive literals 
-       as possible.
+       Some explanation for 4.3: 
+       gain is negtive (or NA) if the new rules let positive literals less, and small if the new rules can only satify a few couple of positive literals. 
+       So our purpose is to choose the max_gain, which means choose a best rule which can satify as much positive literals as possible. 
+       This kind of gain expression is the same as (Basic Knowledge part 3), note that 
        
