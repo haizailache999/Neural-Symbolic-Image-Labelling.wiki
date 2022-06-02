@@ -52,5 +52,7 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
        separate positives from negatives), then find the parent or its further ancestor. 
        Sequential Code Order: use sequential ordering of code. Using before, if before fails, just use feature vector.
 === III. Some code which may be useful. (haven't gone into details yet)
-    1. FOIL python: https://github.com/johntrimble/foil-python. (have using it with python2.7)
+    1. FOIL python: https://github.com/johntrimble/foil-python. (have used it with python2.7)
+
+==== IV.
        
