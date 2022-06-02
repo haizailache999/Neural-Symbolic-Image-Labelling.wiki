@@ -45,7 +45,12 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
        say the unhelpful clauses).
        Pruning: If you get Maximum Gain, you do not need to do more replacement. So we need to search for the literal with new variable which can reduce 
        the number of literals.
-    3. 
+    3. [active inductive logic programming](https://tianyi-zhang.github.io/files/icse2019-active-learning-code-search.pdf)
+       Section 3D:
+       Three inductive bias: Feature Vector: just random select atom, serve as baseline bias.
+       Nested Structure: utilize containment structure. First find the child of one node, if contain fails (because of no available children or cannot 
+       separate positives from negatives), then find the parent or its further ancestor. 
+       Sequential Code Order: use sequential ordering of code. Using before, if before fails, just use feature vector.
 === III. Some code which may be useful. (haven't gone into details yet)
     1. FOIL python: https://github.com/johntrimble/foil-python. (have using it with python2.7)
        
