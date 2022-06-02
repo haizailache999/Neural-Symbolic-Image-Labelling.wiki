@@ -45,6 +45,7 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
        say the unhelpful clauses).
        Pruning: If you get Maximum Gain, you do not need to do more replacement. So we need to search for the literal with new variable which can reduce 
        the number of literals.
+    3. 
 === III. Some code which may be useful. (haven't gone into details yet)
-    1. FOIL python: https://github.com/johntrimble/foil-python.
+    1. FOIL python: https://github.com/johntrimble/foil-python. (have using it with python2.7)
        
