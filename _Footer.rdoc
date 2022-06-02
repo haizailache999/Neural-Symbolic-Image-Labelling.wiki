@@ -54,6 +54,10 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
 === III. Some code which may be useful. (haven't gone into details yet)
     1. FOIL python: https://github.com/johntrimble/foil-python. (have used it with python2.7)
 
-=== IV. My idea
+=== IV. My idea:
+    The example of guitarist:
+    
+![2022 6 2(1)](https://user-images.githubusercontent.com/90511158/171625402-272dba9c-7ec7-400d-bf16-6f9d2b17efbf.jpg)
+
     
        
