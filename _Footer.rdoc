@@ -53,8 +53,10 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
        Sequential Code Order: use sequential ordering of code. Using before, if before fails, just use feature vector.
 === III. Some code which may be useful. (haven't gone into details yet)
     1. FOIL python: https://github.com/johntrimble/foil-python. (have used it with python2.7)
+=== IV. Some paper:
+    1. http://www.cvlibs.net/publications/Geiger2013IJRR.pdf    KITTI dataset (use for benchmark1, city image)
 
-=== IV. My idea:
+=== V. My idea:
     The example of guitarist:
 https://user-images.githubusercontent.com/90511158/171625727-061fce41-784d-4de1-a7f1-8ac0d13e7f8a.jpg
 
