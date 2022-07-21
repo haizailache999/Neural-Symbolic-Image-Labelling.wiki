@@ -60,6 +60,10 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
     4. https://arxiv.org/pdf/2004.01804.pdf     Google landmark dataset v2
     5. https://arxiv.org/pdf/1910.07738.pdf     different dataset for autonomous driving 
     6. https://arxiv.org/pdf/1409.5400.pdf      Paris 500K dataset (from Flickr)
+    7. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8317828        different driving dataset for different target 
+    8. https://link.springer.com/content/pdf/10.1007/s11263-009-0275-4.pdf     A benchmark for object detection and recognition
+    9. http://cs.brown.edu/~sudderth/papers/ijcv08.pdf           object detection and recognition (image retrieval)
+    10. https://arxiv.org/pdf/1903.11027.pdf         a dataset for autonomous driving in different weather
 
 === V. My idea:
     The example of guitarist:
