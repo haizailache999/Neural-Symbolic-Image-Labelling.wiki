@@ -55,6 +55,9 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
     1. FOIL python: https://github.com/johntrimble/foil-python. (have used it with python2.7)
 === IV. Some paper:
     1. http://www.cvlibs.net/publications/Geiger2013IJRR.pdf    KITTI dataset (use for benchmark1, city image)
+    2. https://arxiv.org/pdf/1409.5400.pdf     Flickr dataset
+    3. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5459148       Building Rome in one day. Flickr dataset
+    4. https://arxiv.org/pdf/2004.01804.pdf     Google landmark dataset v2
 
 === V. My idea:
     The example of guitarist:
