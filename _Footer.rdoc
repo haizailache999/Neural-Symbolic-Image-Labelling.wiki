@@ -58,6 +58,7 @@ https://user-images.githubusercontent.com/90511158/170017640-2a4e9afc-38c7-401c-
     2. https://arxiv.org/pdf/1409.5400.pdf     Flickr dataset
     3. https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5459148       Building Rome in one day. Flickr dataset
     4. https://arxiv.org/pdf/2004.01804.pdf     Google landmark dataset v2
+    5. https://arxiv.org/pdf/1910.07738.pdf     different dataset for autonomous driving 
 
 === V. My idea:
     The example of guitarist:
